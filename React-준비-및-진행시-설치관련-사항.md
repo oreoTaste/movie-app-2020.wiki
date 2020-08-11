@@ -16,4 +16,4 @@
 
 [수업내용]
 npm i prop-types : PropType 설치
-npm i axios : axios 설치
+npm i axios : (fetch과 유사한 기능 + fetch를 둘러싼 layer) axios 설치
