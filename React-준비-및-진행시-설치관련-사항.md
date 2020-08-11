@@ -1,0 +1,19 @@
+[Requirements]
+1. nodejs 다운/설치하기
+-> 다운/설치방법 : nodejs.org/에 접속 후 다운로드 설치
+-> 확인방법 : node -v
+
+2. npm 은 nodejs를 설치하면서 자동으로 설치가 되어있을 것이다.
+-> 확인방법 : npm -v
+
+2-1. npm 버전 업데이트하기 : npm install -g npm
+
+3. npx 설치하기 
+-> 설치방법 : npm i npx -g
+
+4. Visual Studio Code 준비하기
+5. Git 준비하기
+
+[수업내용]
+npm i prop-types : PropType 설치
+npm i axios : axios 설치
