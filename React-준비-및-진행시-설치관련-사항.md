@@ -15,6 +15,6 @@
 5. Git 준비하기
 
 [수업내용]
-npm i prop-types : PropType 설치
-npm i axios : (fetch과 유사한 기능 + fetch를 둘러싼 layer) axios 설치
-npm i ng-pages: 클라우드에 올리기 (gh-pages)
+1. npm i prop-types : PropType 설치
+2. npm i axios : (fetch과 유사한 기능 + fetch를 둘러싼 layer) axios 설치
+3. npm i gh-pages: 클라우드에 올리기 (gh-pages)
