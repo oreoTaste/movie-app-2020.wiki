@@ -17,5 +17,6 @@
 [수업내용]
 1. npx create-react-app : react app을 만들수 있는 레포지토리 구성하기 (maven과 유사한 느낌?)
 2. npm i prop-types : PropType 설치
-3. npm i axios : (fetch과 유사한 기능 + fetch를 둘러싼 layer) axios 설치
-4. npm i gh-pages: 클라우드에 올리기 (gh-pages)
+3. npm install react-router-dom : react-router-dom 설치
+4. npm i axios : (fetch과 유사한 기능 + fetch를 둘러싼 layer) axios 설치
+5. npm i gh-pages: 클라우드에 올리기 (gh-pages)
